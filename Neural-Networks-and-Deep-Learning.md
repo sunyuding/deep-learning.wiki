@@ -13,4 +13,7 @@ A convex function 凸函数 always has multiple local optima 局部最佳值. - 
 
 # Deep Neural Network
 ## Parameters vs Hyperparameters
+Applied deep learning is a very empirical process
+Idea => Code => Experiment
+
 
