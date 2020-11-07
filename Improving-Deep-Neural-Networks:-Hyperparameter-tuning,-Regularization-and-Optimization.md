@@ -1,9 +1,27 @@
 # Practical aspects of Deep Learning
 ## Train / Dev / Test sets
+测试集的主要目的是评估模型的效果，如在单个分类器中，往往在百万级别的数据中，我们选择其中 1000 条数据足以评估单个模型的效果。
+
+If you have 10,000,000 examples, how would you split the train/dev/test set?
+100 万数据量：98% / 1% / 1%；
+超百万数据量：99.5% / 0.25% / 0.25%（或者99.5% / 0.4% / 0.1%）
 
 ## Bias / Variance
+应对方法
+
+存在高偏差：
+* 扩大网络规模，如添加隐藏层或隐藏单元数目；
+* 寻找合适的网络架构，使用更大的 NN 结构；
+* 花费更长时间训练。
+
+存在高方差：
+* 获取更多的数据；
+* 正则化（regularization）；
+* 寻找更合适的网络结构。
 
 ## Basic Recipe for Machine Learning
+
+![](https://user-images.githubusercontent.com/14886380/29240263-f7c517ca-7f93-11e7-8549-58856e0ed12f.png)
 
 ## Regularization
 正则化
@@ -11,6 +29,7 @@
 ## Why regularization reduces overfitting?
 
 ## Dropout Regularization
+Inverted dropout(反向随机失活)
 
 ## Understanding Dropout
 Why does drop-out(随机失活) work?
@@ -30,7 +49,9 @@ Why normalize inputs?
 梯度的消失和爆炸
 
 ## Weight Initialization for Deep Networks
-
+Increasing the parameter keep_prob from 0.5 to 0.7 will likely cause the following:
+* Reducing the regularization effect
+* Causing the neural network to end up with a lower training set error
 
 ## Numerical approximation of gradients
 
