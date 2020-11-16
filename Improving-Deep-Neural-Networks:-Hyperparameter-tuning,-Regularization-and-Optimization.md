@@ -63,18 +63,31 @@ Increasing the parameter keep_prob from 0.5 to 0.7 will likely cause the followi
 
 # Optimization algorithms
 
-## Mini-batch gradient descent
+## Mini-batch gradient descent(小批量梯度下降)
+### Batch vs. mini-batch gradient descent
+Vectorization allows you to efficiently compute on _m_ examples.
+
+epoch(遍历)
 
 ## Understanding mini-batch gradient descent
+### Choosing your mini-batch size
+If small set: use batch gradient descent (m <= 2000)
 
-## Exponentially weighted averages
+Make sure mini-batch fit in CPU/GPU memory
+
+## Exponentially weighted averages(指数加权平均)
+
 
 ## Understanding exponentially weighted averages
+### Implementing exponentially weighted averages
 
-## Bias correction in exponentially weighted averages
+
+## Bias correction(偏差修正) in exponentially weighted averages
 
 ## Gradient descent with momentum
+
 ## RMSprop
+
 ## Adam optimization algorithm
 ## Learning rate decay
 ## The problem of local optima
