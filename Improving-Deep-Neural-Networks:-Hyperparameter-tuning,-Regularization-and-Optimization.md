@@ -61,6 +61,8 @@ Increasing the parameter keep_prob from 0.5 to 0.7 will likely cause the followi
 
 ## Yoshua Bengio interview
 
+https://blog.csdn.net/u013733326/article/details/79847918
+
 # Optimization algorithms
 
 ## Mini-batch gradient descent(小批量梯度下降)
