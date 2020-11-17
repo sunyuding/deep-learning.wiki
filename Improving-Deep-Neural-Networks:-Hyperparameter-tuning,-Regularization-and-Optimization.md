@@ -79,14 +79,17 @@ Make sure mini-batch fit in CPU/GPU memory
 
 
 ## Understanding exponentially weighted averages
+
 ### Implementing exponentially weighted averages
 
 
 ## Bias correction(偏差修正) in exponentially weighted averages
 
-## Gradient descent with momentum
+## Gradient descent with momentum（动量梯度下降法）
 
-## RMSprop
+## RMSprop(均方根传递)
+Root Mean Square prop
+On iteration t: compute dw,db on mini-batch
 
 ## Adam optimization algorithm
 ## Learning rate decay
