@@ -92,7 +92,10 @@ Root Mean Square prop
 On iteration t: compute dw,db on mini-batch
 
 ## Adam optimization algorithm
+Sdb=β2 * Sdb + (1 − β2) * d * b^2
+
 ## Learning rate decay
+
 ## The problem of local optima
 ## Yuanqing Lin interview
 # Hyperparameter tuning, Batch Normalization and Programming Frameworks
