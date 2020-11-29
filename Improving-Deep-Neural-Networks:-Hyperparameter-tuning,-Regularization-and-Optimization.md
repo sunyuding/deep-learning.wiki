@@ -127,4 +127,10 @@ Batch Normalization(批量归一化)
 * TensorFlow
 * Theano
 * Torch
+
+Choose deep learning frameworks
+* Ease of programming (development and deployment)
+* Running speed
+* Truly open (open source with good governance) 
+
 ## TensorFlow
