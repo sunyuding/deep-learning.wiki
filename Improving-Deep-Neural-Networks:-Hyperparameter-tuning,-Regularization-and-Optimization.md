@@ -101,14 +101,30 @@ Sdb=β2 * Sdb + (1 − β2) * d * b^2
 ## The problem of local optima
 ## Yuanqing Lin interview
 # Hyperparameter tuning, Batch Normalization and Programming Frameworks
-## Tuning process7m
+## Tuning process
 ## Using an appropriate scale to pick hyperparameters
 ## Hyperparameters tuning in practice: Pandas vs. Caviar
+在训练深度神经网络时，一种情况是有庞大的数据组，但没有许多计算资源或足够的 CPU 和 GPU 的前提下，只能对一个模型进行训练，调试不同的超参数，使得这个模型有最佳的表现。称之为Babysitting one model。另外一种情况是可以对多个模型同时进行训练，每个模型上调试不同的超参数，根据表现情况，选择最佳的模型。称之为Training many models in parallel
+
 ## Normalizing activations in a network
+Batch Normalization(批量归一化)
+
 ## Fitting Batch Norm into a neural network
+![](https://gblobscdn.gitbook.com/assets%2F-Le0cHhI0S0DK8pwlrmD%2F-Le0cKOp1vaxoORIi4ak%2F-Le0ceHuKcfTIKiPZevx%2F275import.png?alt=media)
+
 ## Why does Batch Norm work?
 ## Batch Norm at test time
 ## Softmax Regression
 ## Training a softmax classifier
 ## Deep learning frameworks
+* Caffe/Caffe2
+* CNTK
+* DL4J
+* Keras
+* Lasagne
+* mxnet
+* PaddlePaddle
+* TensorFlow
+* Theano
+* Torch
 ## TensorFlow
